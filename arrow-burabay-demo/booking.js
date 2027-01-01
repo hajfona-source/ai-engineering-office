@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const homes=ARROW.homes;
-const palettes=[['#d1d5bd','#6a8a78','#694a35','#bc905c'],['#c9d3ca','#8da090','#4c5247','#cca771'],['#b2c8c6','#5f8278','#6a4e3d','#d5ac6b'],['#d6c9af','#81937a','#5c5143','#daaf71']];
+const palettes=[['#c9bdb2','#796667','#5d352f','#b58d68'],['#c7b6a9','#887674','#593b34','#cba578'],['#aeb3b9','#746768','#613a33','#d3ac7c'],['#d6c0a9','#86716b','#5f433a','#d2ae77']];
 function cabinArt(i){
  const [sky,forest,roof,wood]=palettes[i],a=i===0||i===2,large=i===3;
  let trees='';
